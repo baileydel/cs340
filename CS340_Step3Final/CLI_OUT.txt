@@ -1,0 +1,144 @@
+Show all Trainers and Their Home Town
+trainerName     | hometown       
+---------------------------------
+Ash             | Pallet Town    
+Misty           | Cerulean City  
+Brock           | Pewter City    
+Gary            | Pallet Town    
+
+Show Boxes Associated with Trainer and Their Pokemon Count
+trainerName     | boxNumber       | pokemonCount   
+---------------------------------------------------
+Ash             | 1               | 2              
+Ash             | 2               | 0              
+Brock           | 1               | 1              
+Gary            | 1               | 1              
+Misty           | 1               | 1              
+
+List all Pokemon
+speciesName     | nickname        | trainerName     | level           | slotNumber      | primaryType     | secondaryType  
+---------------------------------------------------------------------------------------------------------------------------
+Bulbasaur       | None            | Ash             | 18              | 2               | Grass           | Poison         
+Pikachu         | None            | Ash             | 25              | 1               | Electric        | None           
+Onix            | Bedrock         | Brock           | 14              | 1               | Rock            | Ground         
+Eevee           | None            | Gary            | 20              | 1               | Normal          | None           
+Starmie         | None            | Misty           | 21              | 1               | Water           | Psychic        
+
+List all Species of Pokemon and Their Types
+speciesName     | primaryType     | secondaryType  
+---------------------------------------------------
+Bulbasaur       | Grass           | Poison         
+Eevee           | Normal          | None           
+Onix            | Rock            | Ground         
+Pikachu         | Electric        | None           
+Starmie         | Water           | Psychic        
+
+List all PokedexEntries by Trainer
+trainerName     | speciesName     | status         
+---------------------------------------------------
+Ash             | Bulbasaur       | caught         
+Ash             | Pikachu         | caught         
+Brock           | Onix            | caught         
+Gary            | Eevee           | caught         
+Misty           | Pikachu         | seen           
+Misty           | Starmie         | caught         
+
+List all PokedexEntries by Species
+speciesName     | trainerName     | status         
+---------------------------------------------------
+Bulbasaur       | Ash             | caught         
+Eevee           | Gary            | caught         
+Onix            | Brock           | caught         
+Pikachu         | Ash             | caught         
+Pikachu         | Misty           | seen           
+Starmie         | Misty           | caught         
+
+Total Pokedex Entries by Trainer
+trainerName     | total_entries  
+---------------------------------
+Ash             | 2              
+Misty           | 2              
+Brock           | 1              
+Gary            | 1              
+
+Total Trainers with Entries for Each Species
+speciesName     | total_entries  
+---------------------------------
+Pikachu         | 2              
+Starmie         | 1              
+Onix            | 1              
+Bulbasaur       | 1              
+Eevee           | 1              
+
+--- INSERT, UPDATE, DELETE ---
+
+Ash Sees an Onix
+trainerName     | speciesName     | status         
+---------------------------------------------------
+Ash             | Bulbasaur       | caught         
+Ash             | Onix            | seen           
+Ash             | Pikachu         | caught         
+Brock           | Onix            | caught         
+Gary            | Eevee           | caught         
+Misty           | Pikachu         | seen           
+Misty           | Starmie         | caught         
+
+Rows Affected: 1
+
+Update Pokedex entry to its existing status
+Entry already has the requested status.
+
+Ash catches an Onix
+Entry successfully updated.
+
+trainerName     | speciesName     | status         
+---------------------------------------------------
+Ash             | Bulbasaur       | caught         
+Ash             | Onix            | caught         
+Ash             | Pikachu         | caught         
+Brock           | Onix            | caught         
+Gary            | Eevee           | caught         
+Misty           | Pikachu         | seen           
+Misty           | Starmie         | caught         
+
+Ash forgets about an Onix
+trainerName     | speciesName     | status         
+---------------------------------------------------
+Ash             | Bulbasaur       | caught         
+Ash             | Pikachu         | caught         
+Brock           | Onix            | caught         
+Gary            | Eevee           | caught         
+Misty           | Pikachu         | seen           
+Misty           | Starmie         | caught         
+
+Rows Affected: 1
+
+--- INVALID OPERATIONS ---
+
+Update an entry that does not exist
+No matching Pokedex entry found.
+
+Delete an entry that does not exist
+Rows Affected: 0
+
+Add a duplicate entry
+Insert failed: 1062 (23000): Duplicate entry '1-1' for key 'pokedexentries.unique_trainer_species'
+Rows Affected: -1
+
+Update an entry to an invalid status
+Update failed: 3819 (HY000): Check constraint 'pokedexentries_chk_1' is violated.
+Database error.
+
+Delete using an invalid trainerID
+Rows Affected: 0
+
+PokedexEntries After All Operations
+trainerName     | speciesName     | status         
+---------------------------------------------------
+Ash             | Bulbasaur       | caught         
+Ash             | Pikachu         | caught         
+Brock           | Onix            | caught         
+Gary            | Eevee           | caught         
+Misty           | Pikachu         | seen           
+Misty           | Starmie         | caught         
+
