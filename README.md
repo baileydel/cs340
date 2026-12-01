@@ -1,13 +1,12 @@
 # CS340: Introduction to Databases
 
-My work from CS340 at Oregon State University: SQL activities and assignments, a Python and MySQL assignment, an analytical database, and the group project. Everything targets MySQL or MariaDB.
+My work from CS340 at Oregon State University: SQL activities and assignments, a Python and MySQL assignment, and an analytical database. Everything targets MySQL or MariaDB.
 
 ## Layout
 
 ```
 activities/     Short weekly activities
 assignments/    Graded assignments
-project/        Group project, one folder per step
 ```
 
 ## Activities
@@ -32,13 +31,4 @@ project/        Group project, one folder per step
 
 ## Group project
 
-Bill's PC Storage Network is a database for Pokemon trainers to manage their storage boxes and Pokedex entries. It was a two-person project (Group 47).
-
-| Folder | What's in it |
-| --- | --- |
-| [`project/step-3-final`](project/step-3-final) | Step 3 final. The schema with sample data (`DDL.sql`), the queries (`DML.sql`), a Python class that runs them (`main.py`), a script that exercises every operation (`run_main.py`), saved output (`CLI_OUT.txt`) and the project report. |
-| [`project/step-4-draft`](project/step-4-draft) | Step 4 draft. The same project with the queries moved into stored procedures (`PLSQL.sql`). |
-
-Both project folders have their own `README.txt` with setup steps. They read the database login from a `.env` file, which is not in this repo, so you need to create one as described there.
-
-The earlier Step 3 draft is in its own repo: [cs340-project-step3](https://github.com/baileydel/cs340-project-step3).
+The group project, Bill's PC Storage Network, is in its own repo: [CS361-Group-47-Portfolio-Project](https://github.com/baileydel/CS361-Group-47-Portfolio-Project).
